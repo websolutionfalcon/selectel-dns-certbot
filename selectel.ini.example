@@ -1,0 +1,18 @@
+# Selectel API credentials template
+# Copy this file to selectel.ini and fill in your actual credentials
+# IMPORTANT: Never commit selectel.ini to version control!
+
+# Account ID - numeric ID from Selectel control panel (top right corner)
+dns_selectel_api_v2_account_id = YOUR_ACCOUNT_ID
+
+# Project name - the name of your project in Selectel
+dns_selectel_api_v2_project_name = YOUR_PROJECT_NAME
+
+# Service user credentials
+# Create a service user in: Control Panel -> Profile and Settings -> User management -> Service users
+dns_selectel_api_v2_username = YOUR_SERVICE_USER
+
+# Service user password
+# IMPORTANT: If password contains special characters (# ; or spaces), wrap it in quotes
+# Example: dns_selectel_api_v2_password = "MyP@ssw0rd#123"
+dns_selectel_api_v2_password = "YOUR_PASSWORD"
